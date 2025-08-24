@@ -666,7 +666,6 @@ export class MoviesService {
     if (!movie) {
       throw new NotFoundException(`Movie with ID ${id} not found`);
     }
-    // Return detail movie
     const { thumbnail, ...detailMovie } = movie;
     return detailMovie;
   }
